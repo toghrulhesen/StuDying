@@ -40,9 +40,12 @@ public class LoopTask {
         Scanner sc = new Scanner(System.in);
         int a =sc.nextInt();
 
-        if(a==0 || a==1){
+        if(a<0){
+            System.out.println("Menfi ededin faktoriali yoxdur");
+        }
+        else if(a==0 || a==1) {
             System.out.println("0 və 1  ededinin faktoriali= "+1);
-        } else {
+        }else  {
             long faktorial=1;
             for (int i = 1; i <=a ; i++) {
                 faktorial*=i;

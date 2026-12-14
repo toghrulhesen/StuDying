@@ -80,7 +80,7 @@ public class Main {
         // task 4
 
 
-        System.out.println("Herf daxil et");
+/*        System.out.println("Herf daxil et");
         char herf = sc.next().toLowerCase().charAt(0);
 
 
@@ -92,7 +92,7 @@ public class Main {
             default ->
                 System.out.println("samitdir");
 
-        }
+        }*/
 
     }
 

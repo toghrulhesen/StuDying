@@ -46,12 +46,15 @@ public class AdvancedArrayTasks {
         System.out.print("\nIndide ikinci indeksi alim: ");
         int b = sc.nextInt();
 
-        int helper;
-        helper = arr3[a];
-        arr3[a] = arr3[b];
-        arr3[b] = helper;
+        if(a >= 0 && a < arr3.length &&
+                b >= 0 && b < arr3.length){
+            int helper;
+            helper = arr3[a];
+            arr3[a] = arr3[b];
+            arr3[b] = helper;
 
-        System.out.println("\nBuda arrayin: " + Arrays.toString(arr3));
+            System.out.println("\nBuda arrayin: " + Arrays.toString(arr3));
+        }
 
         //3) Array-dən yalnız cüt ədədləri saxla, tək ədədləri sil.
         int count = 0;

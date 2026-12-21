@@ -93,5 +93,33 @@ public class StringTasks {
         //Simvolların tezliyi:
         // Verilmiş sözdə hər simvolun neçə dəfə işləndiyini çap edin.
         // (Məsələn, "banana" → b=1, a=3, n=2)
+
+        {
+
+            char[] wordc = word.toLowerCase().toCharArray();
+            int count;
+            boolean isDuplicate;
+            for (int i = 0; i < wordc.length; i++) {
+                isDuplicate = false;
+                count = 0;
+                for (int j = i-1; j >= 0; j--) {
+                    if (wordc[i] == wordc[j]) {
+                        isDuplicate = true;
+                        break;
+                    }
+                }
+                if (!isDuplicate) {
+                    for (char c : wordc) {
+                        if (wordc[i] == c) {
+                            count++;
+                        }
+                    }
+                    System.out.println(wordc[i] + " = " + count);
+
+                }
+
+            }
+
+        }
     }
 }

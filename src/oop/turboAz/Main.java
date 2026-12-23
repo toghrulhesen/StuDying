@@ -1,4 +1,4 @@
-package oop.TurboAz;
+package oop.turboAz;
 
 import java.math.BigDecimal;
 import java.util.Scanner;

@@ -11,17 +11,17 @@ public class Rectange extends Shape {
     }
 
     @Override
-    int calcualteArea() {
+    public int calcualteArea() {
         return height * width;
     }
 
     @Override
-    int calculatePerimeter() {
+    public int calculatePerimeter() {
         return 2 * (height + width);
     }
 
     @Override
-    String showInfo() {
+    public String showInfo() {
         return "\n\nShape:" +
                 "\n\tRectangle:" +
                 "\n\t\tHeight= " + height +

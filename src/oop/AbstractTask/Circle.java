@@ -8,17 +8,17 @@ public class Circle extends Shape {
     }
 
     @Override
-    int calcualteArea() {
+    public int calcualteArea() {
         return 3 * radius * radius;
     }
 
     @Override
-    int calculatePerimeter() {
+    public int calculatePerimeter() {
         return 2 * 3 * radius;
     }
 
     @Override
-    String showInfo() {
+    public String showInfo() {
         return "\n\nShape:" +
                 "\n\tCircle:" +
                 "\n\t\tRadius= " + radius +

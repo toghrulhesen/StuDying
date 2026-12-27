@@ -1,4 +1,4 @@
-package oop.AbstractTask;
+package oop.abstracttask;
 
 public class Circle extends Shape {
     public int radius;

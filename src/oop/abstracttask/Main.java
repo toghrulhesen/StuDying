@@ -1,6 +1,4 @@
-package oop.AbstractTask;
-
-import java.util.Arrays;
+package oop.abstracttask;
 
 public class Main {
     public static void main(String[] args) {

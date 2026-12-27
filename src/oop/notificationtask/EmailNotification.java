@@ -1,4 +1,4 @@
-package oop.notificationTask;
+package oop.notificationtask;
 
 public class EmailNotification extends Notification{
 

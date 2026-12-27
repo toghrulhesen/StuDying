@@ -1,4 +1,4 @@
-package oop.InterfaceTask;
+package oop.interfacetask;
 
 public class Circle implements Shape {
     public int radius;

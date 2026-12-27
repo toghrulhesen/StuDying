@@ -1,4 +1,4 @@
-package oop.InterfaceTask;
+package oop.interfacetask;
 
 public interface Shape {
     int calcualteArea();

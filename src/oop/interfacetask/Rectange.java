@@ -1,4 +1,4 @@
-package oop.InterfaceTask;
+package oop.interfacetask;
 
 public class Rectange implements Shape {
 

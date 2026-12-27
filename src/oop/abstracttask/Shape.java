@@ -1,4 +1,4 @@
-package oop.AbstractTask;
+package oop.abstracttask;
 
 public abstract class Shape {
     abstract public int calcualteArea();

@@ -1,4 +1,4 @@
-package oop.inheritanceTask;
+package oop.inheritancetask;
 
 import java.math.BigDecimal;
 

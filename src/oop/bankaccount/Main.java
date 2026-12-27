@@ -4,13 +4,11 @@ import java.math.BigDecimal;
 
 public class Main {
     public static void main(String[] args) {
-        BankAccount acc = new BankAccount("", "123456");
+        BankAccount acc = new BankAccount("dafewfwe", "123456");
 
-        acc.withdraw(new BigDecimal(12));
+        acc.deposit(new BigDecimal(0));
 
-        acc.deposit(new BigDecimal(123134));
-
-        acc.withdraw(new BigDecimal(5));
+        acc.withdraw(new BigDecimal(8));
 
 
 

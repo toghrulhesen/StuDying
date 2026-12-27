@@ -29,7 +29,7 @@ public class BankAccount {
     }
 
     public void setOwnerName(String ownerName) {
-        if(ownerName.isBlank())
+        if (ownerName.isBlank())
             throw new IllegalArgumentException("Ad boş ola bilmez");
 
         this.ownerName = ownerName;
@@ -42,7 +42,7 @@ public class BankAccount {
     public BigDecimal getBalance() {
         return balance;
     }
-
+    //burada anotasiya dusur ona gore null validasiyasi qoymadim
     public void deposit(BigDecimal amount) {
         if (amount.compareTo(BigDecimal.ZERO) > 0) {
             balance = balance.add(amount);
@@ -52,13 +52,17 @@ public class BankAccount {
         }
     }
 
+    //burada da @NotNull anotasiyasi avtomatik gelir ona gore elave yoxlamadim
     public void withdraw(BigDecimal amount) {
-        if (balance.compareTo(amount) >= 0) {
-            balance = balance.subtract(amount);
-            System.out.println("\nKartinizi ve pulunuzu götürün");
-        } else {
+        if (amount.compareTo(BigDecimal.ZERO) <= 0) {
+            System.out.println("Keçərli bir eded daxil edin");
+            return;
+        } else if (balance.compareTo(amount) < 0) {
             System.out.println("\nBalansda kifayet qeder mebleg yoxdur");
+            return;
         }
+        balance = balance.subtract(amount);
+        System.out.println("Kartınızı və pulunuzu götürün");
     }
 
     public String showInfo() {

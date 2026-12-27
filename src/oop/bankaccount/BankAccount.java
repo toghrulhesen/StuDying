@@ -5,7 +5,8 @@ import java.math.BigDecimal;
 public class BankAccount {
 
     //Constructor ad və hesab nömrəsini qəbul etsin, ilkin balans isə 0 olsun.+
-    //Ad boş ola bilməz. Getter və setter ilə yoxlayın.+-
+    //Ad boş ola bilməz. -
+    // Getter və setter ilə yoxlayın.+
     //Hesab nömrəsi yalnız oxuna bilsin, sonradan dəyişdirilməsin.+
     //Balans kənardan birbaşa dəyişdirilə bilməsin, yalnız oxunsun.+
     //deposit(amount) metodu balansı artırsın. Məbləğ 0 və ya mənfi olarsa, xəta mesajı çıxsın.+
@@ -19,7 +20,7 @@ public class BankAccount {
 
 
     public BankAccount(String ownerName, String accountNumber) {
-        this.ownerName = ownerName;
+        setOwnerName(ownerName);
         this.accountNumber = accountNumber;
     }
 
@@ -28,6 +29,8 @@ public class BankAccount {
     }
 
     public void setOwnerName(String ownerName) {
+        if(ownerName.isBlank())
+            throw new IllegalArgumentException("Ad boş ola bilmez");
 
         this.ownerName = ownerName;
     }
